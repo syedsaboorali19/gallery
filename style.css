@@ -1,0 +1,76 @@
+/* .container{
+    display: grid;
+    grid-template-columns: 20% 49% 24%;
+    grid-template-columns: 2fr 2fr 2fr;
+    grid-template-columns: repeat(3,2fr);
+    grid-template-rows: repeat(4,200px);
+    justify-content: center;
+    justify-items: center;
+    gap: 20px;
+
+} */
+/* .container div{
+    background-color: aqua;
+    margin: 20px;
+    height: 100px;
+    width: 100%;
+    text-align: center;
+} */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+h1{
+    text-align: center;
+    padding: 30px 0px 10px;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    grid-template-rows: 300px 300px;
+    padding: 20px;
+}
+
+.gallery-item{
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.8);
+    background-color: white;
+
+    transition: transfrom 1s ease;
+}
+
+.gallery-item:hover{
+    transform: scale(1.05);
+}
+.gallery-item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: tranform 0.4s ease;
+    display: block;
+
+}
+
+.gallery-item:hover{
+    transform: scale(1.08);
+}
+@media(max-width:768px){
+    .gallery{
+        grid-template-columns: repeat(2,2fr);
+    }
+}
+
+@media(max-width:580px){
+    .gallery{
+        grid-template-columns: repeat(1,2fr);
+    }
+}
